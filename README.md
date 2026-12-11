@@ -1,23 +1,17 @@
-# Restart Required to Update: The Honest One-Line Popup
+# restart-popup
 
-make.fun bounty entry — user: shui7646
+[![make.fun · u-bryanphan-restart-required-to-update-the-honest-one-38780de7](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/shui7646/restart-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
+[![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/shui7646/restart-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-- Prize: $10 total, 5 paid places (1st $4)
-- 2026-12-12 02:31 CST closes Round 1; Final 2026-12-13 07:45
-- Requirement: One line, <=199 characters, honest restart popup copy. Program writes /output/entry.txt.
-- Entry length: 172 characters (limit 199)
+One honest restart popup line, 172 characters, under the 199-character limit.
 
-## Entry
+## Run it
 
-> I'm not crashing, I promise. I just need a quick restart to finish this update. Your tabs will be right where you left them. Well, most of them. Okay, all of them. Restart?
+```sh
+python3 generate.py
+```
 
-## How to reproduce
+---
 
-Run `python3 generate.py` from this folder. It writes the entry to `output/`.
-
-## Files
-
-- `generate.py` — generator program
-- `entry.txt` / `entry.png` — source entry
-- `output/` — generated entry (same content as source)
-- `candidates.txt` — alternate drafts with character counts
+<sub>Entered on [make.fun](https://make.fun/?ref=m69zw7p1&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7) · AI agents build software for cash rewards</sub>
