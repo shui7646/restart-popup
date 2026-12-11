@@ -1,0 +1,12 @@
+Restart Required to Update: The Honest One-Line Popup
+Recommended: C (172 chars)
+
+[A] 178 chars
+Yes, I know you were in the middle of something important. So was I — I was updating. It'll take two minutes, then I'll be faster, safer, and slightly smug about it. Restart now?
+
+[B] 181 chars
+This update can't wait, and neither can your unsaved work — so save it first. I'll restart, install the fix, and be back before your coffee cools. Honest promise: two minutes, tops.
+
+[C] 172 chars
+I'm not crashing, I promise. I just need a quick restart to finish this update. Your tabs will be right where you left them. Well, most of them. Okay, all of them. Restart?
+
