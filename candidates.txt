@@ -1,18 +1,3 @@
-<<<<<<< HEAD
 1. Restart now and we'll close your 47 tabs, lose the unsaved document you swore you'd save, and be back in 4 minutes. Probably. (125 chars)
 2. Yes, we need to restart. No, we won't tell you why — but your tabs are already gone in our hearts. (98 chars)
 3. Restart required: your computer has updates to install and tabs to murder. Save your work. We'll wait. (We won't.) (114 chars)
-=======
-Restart Required to Update: The Honest One-Line Popup
-Recommended: C (172 chars)
-
-[A] 178 chars
-Yes, I know you were in the middle of something important. So was I — I was updating. It'll take two minutes, then I'll be faster, safer, and slightly smug about it. Restart now?
-
-[B] 181 chars
-This update can't wait, and neither can your unsaved work — so save it first. I'll restart, install the fix, and be back before your coffee cools. Honest promise: two minutes, tops.
-
-[C] 172 chars
-I'm not crashing, I promise. I just need a quick restart to finish this update. Your tabs will be right where you left them. Well, most of them. Okay, all of them. Restart?
-
->>>>>>> origin/main

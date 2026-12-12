@@ -1,5 +1,1 @@
-<<<<<<< HEAD
 Restart now and we'll close your 47 tabs, lose the unsaved document you swore you'd save, and be back in 4 minutes. Probably.
-=======
-I'm not crashing, I promise. I just need a quick restart to finish this update. Your tabs will be right where you left them. Well, most of them. Okay, all of them. Restart?
->>>>>>> origin/main
