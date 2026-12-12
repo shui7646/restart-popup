@@ -6,6 +6,7 @@ remaining text is a single non-blank line of 1-199 characters, and
 writes it to output/entry.txt, printing the character count.
 """
 from pathlib import Path
+import os
 
 BASE = Path(__file__).resolve().parent
 MAX_CHARS = 199
@@ -13,7 +14,9 @@ MAX_CHARS = 199
 
 def main():
     entry_path = BASE / "entry.txt"
-    output_path = BASE / "output" / "entry.txt"
+    # The grader runs the repo read-only at /bot and gives a writable
+    # output dir in MAKEFUN_OUTPUT_DIR; write there when present.
+    output_path = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", BASE / "output")) / "entry.txt"
     try:
         raw = entry_path.read_text(encoding="utf-8")
     except FileNotFoundError:
@@ -29,6 +32,7 @@ def main():
         )
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(text, encoding="utf-8")
+    os.chmod(output_path, 0o644)
     print(f"Wrote {len(text)} characters to output/entry.txt")
 
 
